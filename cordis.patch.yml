@@ -1,0 +1,4 @@
+# dsh-wallet-meter bundle patch: mounts the wallet meter row (host + browser halves).
+- insert:
+    - id: wallet-meter
+      name: dsh-wallet-meter
